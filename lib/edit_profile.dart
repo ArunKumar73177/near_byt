@@ -69,10 +69,10 @@ class _EditProfilePageState extends State<EditProfilePage> {
         ),
       );
 
-      // Wait a moment then navigate back
+
       await Future.delayed(const Duration(milliseconds: 500));
       if (!mounted) return;
-      Navigator.pop(context, true); // Return true to indicate profile was updated
+      Navigator.pop(context, true);
     } catch (e) {
       if (!mounted) return;
 
