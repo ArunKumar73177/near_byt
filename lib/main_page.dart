@@ -102,7 +102,7 @@ class Product {
     required this.longitude,
   });
 }
-// Demo Productsgit
+
 final List<Product> mockProducts = [
   Product(
     id: '1',
@@ -503,7 +503,7 @@ class ProductCard extends StatelessWidget {
   }
 }
 
-// Product Detail Page
+
 class ProductDetailPage extends StatefulWidget {
   final Product product;
 
