@@ -533,7 +533,6 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Image Gallery
             Container(
               color: Colors.grey[100],
               child: Column(
@@ -585,7 +584,7 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
                 ],
               ),
             ),
-            // Product Details
+
             Padding(
               padding: const EdgeInsets.all(16),
               child: Column(
