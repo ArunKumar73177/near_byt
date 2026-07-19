@@ -42,3 +42,5 @@ flutter run
 
 About:-
 near_byt is built to make buying and selling within your local area fast and easy. No long deliveries, no far-away sellers — everything happens nearby.
+
+
